@@ -1,6 +1,6 @@
 Name:           sreadahead
 Version:        1.0
-Release:        5
+Release:        6
 Summary:        Read ahead pagecontent at boot
 Group:          System/Base
 URL:            https://code.google.com/p/sreadahead/
@@ -23,10 +23,10 @@ Sreadahead is a read ahead pagecontent at boot.
 
 %prep
 %setup -q
-%patch0 -p1 -b .timeout
-%patch1 -p1 -b .ftrace_printk
-%patch2 -p1 -b .debugfsmnt
-%patch3 -p1 -b .2629
+%patch 0 -p1 -b .timeout
+%patch 1 -p1 -b .ftrace_printk
+%patch 2 -p1 -b .debugfsmnt
+%patch 3 -p1 -b .2629
 
 %build
 %make CFLAGS="$RPM_OPT_FLAGS"
